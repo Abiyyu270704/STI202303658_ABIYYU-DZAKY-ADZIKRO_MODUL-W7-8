@@ -1,0 +1,2 @@
+- [x] Fix video URL by removing space in "api docs" to "api-docs"
+- [x] Update _loadNotes to set _notesController.text with loaded text
